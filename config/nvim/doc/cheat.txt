@@ -31,6 +31,22 @@ Practising these. Move a line to its section once it's a reflex.
   g qf @           same from the shell, opens Neovim on the hunks
   :windo set wrap  wrap both sides of a \hd diff (long prose)  |:windo|
   zz  zt  zb       cursor line to middle / top / bottom        |zz|
+  :new | setf git | r !git log -p --follow -- #
+                   file history with diffs, across renames     |c_#|
+  git log -L 40,60:{file}    history of just those lines
+  git log -L :{func}:{file}  history of one function
+  gcc  gc{motion}  toggle comment: line / motion, v gc too     |gcc|
+  dgc  gcgc        delete / uncomment the whole comment block  |o_gc|
+  CTRL-G  CTRL-T   typing /pat: next / previous match, <Esc> back |c_CTRL-G|
+  :!xcrun swift-demangle <cword>
+                   demangle the Swift symbol under the cursor  |<cword>|
+  :%s/pat//gn      count matches, changes nothing              |count-items|
+  v g CTRL-A       column of 1s becomes 1, 2, 3, ...           |v_g_CTRL-A|
+  * cgn {text}     change the next match, . for each one after |gn|
+  CTRL-L           clear highlight, :diffupdate, redraw       |CTRL-L-default|
+  : ... CTRL-F  q:  edit the : line / history as a buffer, <CR> runs |cmdwin|
+  <C-l> = CTRL-L   key names: C Ctrl, S Shift, M/A Alt (Option), D Cmd
+                   case doesn't matter with Ctrl               |key-notation|
 
 ==============================================================================
 GREP AND QUICKFIX                                               *cheat-grep*
